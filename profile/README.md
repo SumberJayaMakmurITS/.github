@@ -1,5 +1,4 @@
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/0490e3e2-a6ee-46d2-a4dd-74f524ef3dc5" />## Hi there 👋
-
+## Welcome to Our Team!
 This organization is dedicated to the **Sumber Jaya Makmur Robotics Internship Team**, especially to ease communication and teamwork within the programming division.
 
 ### People Behind the Programming Division
