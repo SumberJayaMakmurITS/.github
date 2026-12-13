@@ -3,7 +3,9 @@ This organization is dedicated to the **Sumber Jaya Makmur Robotics Internship T
 
 ### People Behind the Programming Division
 
-1. **Louis Gabriel**
-   [![GitHub](https://img.shields.io/badge/GitHub-louisGabriel--Dev-181717?style=flat&logo=github&logoColor=white)](https://github.com/louisGabriel-Dev)
-2. **M. Raihan Pratama**
-   [![GitHub](https://img.shields.io/badge/GitHub-mraihan14-181717?style=flat&logo=github&logoColor=white)](https://github.com/mraihan14)
+1. [![GitHub](https://img.shields.io/badge/GitHub-louisGabriel--Dev-181717?style=flat&logo=github&logoColor=white)](https://github.com/louisGabriel-Dev) **Louis Gabriel**
+2. [![GitHub](https://img.shields.io/badge/GitHub-mraihan14-181717?style=flat&logo=github&logoColor=white)](https://github.com/mraihan14) **M. Raihan Pratama**
+
+### To-Do :
+
+- [ ] Configure the buttons to turn the robot on and off using the joystick controller.
