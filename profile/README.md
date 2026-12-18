@@ -1,5 +1,5 @@
 ## Welcome to Our Team!
-This organization is dedicated to the **Sumber Jaya Makmur Robotics Internship Team**, especially to ease communication and teamwork within the programming division.
+This organization is dedicated to the **Sumber Jaya Makmur Robotics Internship Team**, created especially to ease communication and teamwork within the programming division.
 
 ### People Behind the Programming Division
 
@@ -8,4 +8,5 @@ This organization is dedicated to the **Sumber Jaya Makmur Robotics Internship T
 
 ### To-Do :
 
-- [ ] Configure the buttons to turn the robot on and off using the joystick controller.
+- [X] Configure the joystick buttons to turn the robot on and off.
+  - Button [O] starts all thrusters, button [X] stops all thrusters, and button [▫] kills all thrusters immediately.
